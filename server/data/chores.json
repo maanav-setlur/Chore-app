@@ -1,0 +1,71 @@
+{
+  "chores": [
+    {
+      "title": "Clean kitchen",
+      "categoryId": "cat-1",
+      "assigneeId": "tm-1",
+      "date": "2026-01-27",
+      "recurrence": {
+        "type": "weekly",
+        "interval": 1
+      },
+      "id": "9c053d6d-5400-423c-9b61-7bdfd3782c5e",
+      "createdAt": "2026-01-25T00:33:24.344Z"
+    },
+    {
+      "title": "v",
+      "categoryId": "cat-2",
+      "assigneeId": null,
+      "date": "2026-01-24",
+      "recurrence": {
+        "type": "none"
+      },
+      "id": "766cac50-c0cb-4f5f-87b0-b206743e8bcb",
+      "createdAt": "2026-01-25T00:47:54.119Z"
+    }
+  ],
+  "teamMembers": [
+    {
+      "id": "tm-1",
+      "name": "Alice",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "tm-2",
+      "name": "Bob",
+      "color": "#22c55e"
+    },
+    {
+      "id": "tm-3",
+      "name": "Charlie",
+      "color": "#f97316"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Cleaning",
+      "color": "#3b82f6"
+    },
+    {
+      "id": "cat-2",
+      "name": "Restocking",
+      "color": "#22c55e"
+    },
+    {
+      "id": "cat-3",
+      "name": "Maintenance",
+      "color": "#f97316"
+    },
+    {
+      "id": "cat-4",
+      "name": "Kitchen",
+      "color": "#a855f7"
+    },
+    {
+      "id": "cat-5",
+      "name": "General",
+      "color": "#6b7280"
+    }
+  ]
+}
